@@ -1,0 +1,1 @@
+Published from [samykabu/sanduq-skills](https://github.com/samykabu/sanduq-skills/blob/150f808bcd44456a1f9f8378858cae1dc0cccd38/docs/product-map.md) at `150f808`. The pages live in the repository's `docs/` folder; edit them there. MIT licensed.
